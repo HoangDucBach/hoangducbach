@@ -1,5 +1,5 @@
 <h1 align="center">GM 👋, I'm <strong>Wyner</strong></h1>
-<h3 align="center">Software Engineer · DeFi & Blockchain Researcher</h3>
+<h3 align="center">Software Engineer · Blockchain Developer</h3>
 
 ---
 
